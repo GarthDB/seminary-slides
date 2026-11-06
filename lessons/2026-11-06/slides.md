@@ -118,6 +118,17 @@ Presenter Notes:
 -->
 
 ---
+layout: image
+image: ./images/old-testament-bookmark.jpg
+backgroundSize: contain
+---
+
+<!--
+Presenter Notes:
+- Old Testament bookmark image.
+-->
+
+---
 layout: section
 ---
 
