@@ -44,3 +44,7 @@ coverage/
 # Temporary folders
 tmp/
 temp/
+
+# Local MCP config (contains secrets)
+.cursor/mcp.json
+.mcp.json
