@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" role="img" aria-label="A glass jar labeled with a glowing light, representing faith in Jesus Christ">
+  <!-- glass body -->
+  <path d="M60 60 Q40 70 40 100 L40 280 Q40 305 65 305 L175 305 Q200 305 200 280 L200 100 Q200 70 180 60 Z"
+        fill="#ffffff" fill-opacity="0.18" stroke="#64748b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M54 110 L54 270" stroke="#ffffff" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+  <!-- neck and lid -->
+  <rect x="76" y="42" width="88" height="16" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/>
+  <rect x="68" y="18" width="104" height="26" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <!-- label with light -->
+  <rect x="62" y="108" width="116" height="118" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <g stroke="#f59e0b" stroke-width="5" stroke-linecap="round">
+    <line x1="120" y1="132" x2="120" y2="144"/>
+    <line x1="120" y1="190" x2="120" y2="202"/>
+    <line x1="91" y1="167" x2="103" y2="167"/>
+    <line x1="137" y1="167" x2="149" y2="167"/>
+    <line x1="99" y1="146" x2="107" y2="154"/>
+    <line x1="133" y1="154" x2="141" y2="146"/>
+    <line x1="99" y1="188" x2="107" y2="180"/>
+    <line x1="133" y1="180" x2="141" y2="188"/>
+  </g>
+  <circle cx="120" cy="167" r="14" fill="#f59e0b"/>
+  <text x="120" y="219" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#78350f">FAITH</text>
+</svg>

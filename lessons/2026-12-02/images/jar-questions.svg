@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" role="img" aria-label="A glass jar labeled with a question mark and holding a few folded papers">
+  <!-- folded papers inside -->
+  <g stroke="#a8a29e" stroke-width="1.5" fill="#fffbeb">
+    <rect x="52" y="272" width="46" height="28" rx="3" transform="rotate(-8 75 286)"/>
+    <rect x="104" y="276" width="50" height="26" rx="3" transform="rotate(6 129 289)"/>
+    <rect x="144" y="266" width="44" height="30" rx="3" transform="rotate(-14 166 281)"/>
+    <rect x="82" y="250" width="44" height="28" rx="3" transform="rotate(12 104 264)"/>
+    <rect x="124" y="244" width="42" height="26" rx="3" transform="rotate(-5 145 257)"/>
+  </g>
+  <!-- glass body -->
+  <path d="M60 60 Q40 70 40 100 L40 280 Q40 305 65 305 L175 305 Q200 305 200 280 L200 100 Q200 70 180 60 Z"
+        fill="#ffffff" fill-opacity="0.18" stroke="#64748b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M54 110 L54 270" stroke="#ffffff" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+  <!-- neck and lid -->
+  <rect x="76" y="42" width="88" height="16" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/>
+  <rect x="68" y="18" width="104" height="26" rx="5" fill="#94a3b8" stroke="#475569" stroke-width="3"/>
+  <!-- label -->
+  <rect x="62" y="108" width="116" height="118" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="120" y="198" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#7c3aed">?</text>
+</svg>
