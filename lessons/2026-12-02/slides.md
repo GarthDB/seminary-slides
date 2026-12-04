@@ -299,6 +299,29 @@ Presenter Notes:
 -->
 
 ---
+layout: default
+---
+
+# Doing Our Best While We Wait
+
+<div class="p-5 bg-green-50 rounded-lg text-lg leading-relaxed text-gray-800">
+
+“If I do not know the will of my Father, and what He requires of me in a certain transaction, if I ask Him to give me wisdom concerning any requirement in life, or in regard to my own course, or that of my friends, my family, my children, or those that I preside over, and get no answer from Him, and then do the very best that my judgment will teach me, He is bound to own and honor that transaction, and He will do so to all intents and purposes.”
+
+</div>
+
+<div class="mt-3 text-sm">
+President Brigham Young
+</div>
+
+<!--
+Presenter Notes:
+- About 2 minutes. Have a student read it aloud.
+- Ask: What does this teach about how God responds when we ask, don't get an answer, and then act in faith using our best judgment?
+- Add the source citation here if you want it on the slide.
+-->
+
+---
 layout: section
 ---
 
