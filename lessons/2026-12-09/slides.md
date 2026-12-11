@@ -214,7 +214,7 @@ layout: default
 
 <div class="p-6 bg-purple-50 rounded-lg text-lg leading-relaxed text-gray-800">
 
-As we study today, pay close attention to feelings and thoughts that come to your mind and heart through the Holy Ghost (see **Doctrine and Covenants 8:2–3**).
+As we study today, pay close attention to feelings and thoughts that come to your mind and heart through the Holy Ghost (see [**Doctrine and Covenants 8:2–3**](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2)).
 
 This is how the Holy Ghost can help you recognize both **what you are doing well** and **ways you can improve** in your efforts to follow Their standards to worthily enter Their house.
 
@@ -254,9 +254,9 @@ layout: default
 
 In groups of three, each person reads one passage. Look for what you can learn about entering the Lord's house.
 
-- **Psalm 24:3–4** — "hill of the Lord" can represent the temple
-- **Jeremiah 7:1–3** — Jeremiah was the prophet during a time of wickedness in Judah
-- **Ezekiel 44:4–5, 9** — "mark well" (v. 5) could mean "pay attention to"; "uncircumcised in heart" (v. 9) could mean not separating themselves from sin and the world
+- [**Psalm 24:3–4**](https://www.churchofjesuschrist.org/study/scriptures/ot/ps/24?lang=eng&id=p3-p4#p3) — "hill of the Lord" can represent the temple
+- [**Jeremiah 7:1–3**](https://www.churchofjesuschrist.org/study/scriptures/ot/jer/7?lang=eng&id=p1-p3#p1) — Jeremiah was the prophet during a time of wickedness in Judah
+- [**Ezekiel 44:4–5, 9**](https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/44?lang=eng&id=p4-p5,p9#p4) — "mark well" (v. 5) could mean "pay attention to"; "uncircumcised in heart" (v. 9) could mean not separating themselves from sin and the world
 
 </div>
 
