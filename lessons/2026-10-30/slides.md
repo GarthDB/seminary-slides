@@ -1,5 +1,7 @@
 ---
 theme: default
+addons:
+  - ../addons/seminary
 routerMode: hash
 class: text-center
 highlighter: shiki

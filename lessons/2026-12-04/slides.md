@@ -1,5 +1,7 @@
 ---
 theme: default
+addons:
+  - ../addons/seminary
 routerMode: hash
 background: https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1920&q=60
 class: text-center text-white

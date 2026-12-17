@@ -1,5 +1,7 @@
 ---
 theme: default
+addons:
+  - ../addons/seminary
 routerMode: hash
 background: https://source.unsplash.com/1920x1080/?heaven,light,hope
 class: text-center

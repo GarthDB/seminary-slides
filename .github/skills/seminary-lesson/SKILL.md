@@ -140,6 +140,14 @@ If fetch fails, HTML has no `<article>`, or the site layout changes:
 - Suggest opening the URL in a browser to confirm it loads.
 - Offer to create `slides.md` from `lessons/templates/lesson-template.md` manually.
 
+## Dark mode (required)
+
+Every lesson must load the shared addon (`addons: - ../addons/seminary` in frontmatter; the template and `create-lesson.py` already include it). It makes `bg-*-50/100`, gradients and `bg-white` boxes readable in dark mode. Rules when writing slides:
+
+- Use Tailwind `bg-<color>-50` / `-100` classes for callouts. Never hard-code light backgrounds with inline `style=` or `bg-[#...]`.
+- Don't rely on dark mode being off; never ship a light box without going through those classes.
+- Run `npm run check-dark-mode` (also runs in `npm run build-all`); it fails on a missing addon or an uncovered color.
+
 ## Validation (optional)
 
 If [skills-ref](https://github.com/agentskills/agentskills/tree/main/skills-ref) is installed:

@@ -1,5 +1,7 @@
 ---
 theme: default
+addons:
+  - ../addons/seminary
 routerMode: hash
 background: ./images/stargazing.jpg
 class: text-center text-white

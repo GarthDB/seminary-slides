@@ -349,6 +349,8 @@ def build_slides(outline: LessonOutline, iso_date: str, student: str) -> str:
 
     header = f"""---
 theme: default
+addons:
+  - ../addons/seminary
 routerMode: hash
 background: https://source.unsplash.com/1920x1080/?scripture,faith
 class: text-center

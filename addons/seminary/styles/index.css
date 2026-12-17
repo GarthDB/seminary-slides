@@ -1,0 +1,71 @@
+/*
+ * Seminary slides: shared styles, injected into EVERY lesson by vite.config.js.
+ *
+ * Why this exists: lessons use light Tailwind surfaces (bg-blue-50, bg-white,
+ * gradients from-*-50 ...). Slidev's dark mode flips the default text color to
+ * near-white, so any light box that doesn't also pin a text color becomes
+ * white-on-pale (unreadable). Fixing that per slide has failed repeatedly, so
+ * the rule lives here: in dark mode every light surface becomes a dark tinted
+ * surface and its text becomes light. Light mode is untouched.
+ *
+ * To support a new surface color, add it to the lists below AND to
+ * SURFACE_COLORS in .github/scripts/check-dark-mode.js.
+ */
+
+/* Per-color tint (rgb channels) used for the dark surface */
+.dark :is(.bg-blue-50, .bg-blue-100, .from-blue-50, .from-blue-100) { --seminary-tint: 59 130 246; }
+.dark :is(.bg-green-50, .bg-green-100, .from-green-50, .from-green-100) { --seminary-tint: 34 197 94; }
+.dark :is(.bg-purple-50, .bg-purple-100, .from-purple-50, .from-purple-100) { --seminary-tint: 168 85 247; }
+.dark :is(.bg-yellow-50, .bg-yellow-100, .from-yellow-50, .from-yellow-100) { --seminary-tint: 234 179 8; }
+.dark :is(.bg-indigo-50, .bg-indigo-100, .from-indigo-50, .from-indigo-100) { --seminary-tint: 99 102 241; }
+.dark :is(.bg-pink-50, .bg-pink-100, .from-pink-50, .from-pink-100) { --seminary-tint: 236 72 153; }
+.dark :is(.bg-teal-50, .bg-teal-100, .from-teal-50, .from-teal-100) { --seminary-tint: 20 184 166; }
+.dark :is(.bg-amber-50, .bg-amber-100, .from-amber-50, .from-amber-100) { --seminary-tint: 245 158 11; }
+.dark :is(.bg-orange-50, .bg-orange-100, .from-orange-50, .from-orange-100) { --seminary-tint: 249 115 22; }
+.dark :is(.bg-red-50, .bg-red-100, .from-red-50, .from-red-100) { --seminary-tint: 239 68 68; }
+.dark :is(.bg-gray-50, .bg-gray-100, .from-gray-50, .from-gray-100) { --seminary-tint: 156 163 175; }
+.dark :is(.bg-cyan-50, .bg-cyan-100, .from-cyan-50, .from-cyan-100) { --seminary-tint: 6 182 212; }
+.dark :is(.bg-sky-50, .bg-sky-100, .from-sky-50, .from-sky-100) { --seminary-tint: 14 165 233; }
+.dark :is(.bg-rose-50, .bg-rose-100, .from-rose-50, .from-rose-100) { --seminary-tint: 244 63 94; }
+.dark :is(.bg-emerald-50, .bg-emerald-100, .from-emerald-50, .from-emerald-100) { --seminary-tint: 16 185 129; }
+
+/* Surfaces (solid or gradient): dark tinted box, light text */
+.dark :is(
+  .bg-blue-50, .bg-blue-100, .bg-green-50, .bg-green-100, .bg-purple-50, .bg-purple-100,
+  .bg-yellow-50, .bg-yellow-100, .bg-indigo-50, .bg-indigo-100, .bg-pink-50, .bg-pink-100,
+  .bg-teal-50, .bg-teal-100, .bg-amber-50, .bg-amber-100, .bg-orange-50, .bg-orange-100,
+  .bg-red-50, .bg-red-100, .bg-gray-50, .bg-gray-100, .bg-cyan-50, .bg-cyan-100,
+  .bg-sky-50, .bg-sky-100, .bg-rose-50, .bg-rose-100, .bg-emerald-50, .bg-emerald-100,
+  .from-blue-50, .from-blue-100, .from-green-50, .from-green-100, .from-purple-50, .from-purple-100,
+  .from-yellow-50, .from-yellow-100, .from-indigo-50, .from-indigo-100, .from-pink-50, .from-pink-100,
+  .from-teal-50, .from-teal-100, .from-amber-50, .from-amber-100, .from-orange-50, .from-orange-100,
+  .from-red-50, .from-red-100, .from-gray-50, .from-gray-100, .from-cyan-50, .from-cyan-100,
+  .from-sky-50, .from-sky-100, .from-rose-50, .from-rose-100, .from-emerald-50, .from-emerald-100
+) {
+  background-image: none !important;
+  background-color: rgb(var(--seminary-tint, 148 163 184) / 0.18) !important;
+  color: #f3f4f6 !important;
+}
+.dark :is(.bg-white, .bg-white\/50, .bg-white\/70) {
+  background-color: rgb(255 255 255 / 0.08) !important;
+  color: #f3f4f6 !important;
+}
+
+/* Text inside any surface inherits the light color (beats utility classes on children) */
+.dark :is([class*="bg-"][class*="-50"], [class*="bg-"][class*="-100"], .bg-white) :is(p, li, strong, em, span, h1, h2, h3, h4, blockquote, td, th, div) {
+  color: inherit;
+}
+
+/* Text pinned to dark/mid colors for light mode must flip in dark mode */
+.dark :is(.text-gray-600, .text-gray-700, .text-gray-800, .text-gray-900) { color: #e5e7eb; }
+.dark :is(.text-gray-400, .text-gray-500) { color: #9ca3af; }
+.dark :is(.text-blue-500, .text-blue-600, .text-blue-700, .text-blue-800) { color: #93c5fd; }
+.dark .text-teal-700 { color: #5eead4; }
+.dark .text-indigo-700 { color: #a5b4fc; }
+.dark :is(.text-purple-600, .text-purple-700) { color: #d8b4fe; }
+.dark .text-red-700 { color: #fca5a5; }
+
+/* Pale borders are glaring on dark */
+.dark :is(.border-amber-200, .border-purple-200, .border-blue-200, .border-teal-200, .border-green-200, .border-indigo-200, .border-gray-200) {
+  border-color: rgb(255 255 255 / 0.2);
+}
