@@ -699,6 +699,7 @@ layout: default
 </div>
 
 <div class="text-center text-sm text-gray-500">
+
 - [Doctrine and Covenants 1:20–21](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21?lang=eng)
 </div>
 
@@ -729,26 +730,32 @@ layout: section
 <v-clicks>
 
 <div class="p-4 bg-blue-50 rounded-lg text-gray-800">
+
 🏛️ **Temples** connect us to heaven and help us become like God
 </div>
 
 <div class="p-4 bg-green-50 rounded-lg text-gray-800">
+
 👨‍👩‍👧‍👦 **Families** can be eternal through temple covenants
 </div>
 
 <div class="p-4 bg-purple-50 rounded-lg text-gray-800">
+
 📖 **Personal revelation** is available to all of us through the Holy Ghost
 </div>
 
 <div class="p-4 bg-yellow-50 rounded-lg text-gray-800">
+
 ✝️ **Jesus Christ** is at the center of everything we learn and do
 </div>
 
 <div class="p-4 bg-pink-50 rounded-lg text-gray-800">
+
 💪 **Acquiring spiritual knowledge** is a skill you can use throughout your life
 </div>
 
 <div class="p-4 bg-orange-50 rounded-lg text-gray-800">
+
 🎯 **Your divine potential** is infinite - you can become like Heavenly Father
 </div>
 
@@ -837,6 +844,7 @@ class: text-center
 </div>
 
 <div class="text-sm text-gray-500">
+
 - [Doctrine and Covenants 67:13](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/67.13?lang=eng)
 </div>
 
@@ -877,6 +885,7 @@ layout: end
 </div>
 
 <div class="text-sm text-gray-500 mt-4">
+
 - [Doctrine and Covenants 84:88](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84.88?lang=eng)
 </div>
 

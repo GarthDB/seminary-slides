@@ -168,6 +168,7 @@ class: text-center
 </div>
 
 <div class="pt-4 text-xl text-gray-700">
+
 The value is in **knowing where to look** and **what to look for**.
 </div>
 
@@ -323,6 +324,7 @@ layout: default
 </div>
 
 <div class="text-lg text-gray-700 text-center">
+
 Mark this in a **third** color.
 </div>
 

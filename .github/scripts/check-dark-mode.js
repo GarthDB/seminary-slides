@@ -36,6 +36,12 @@ for (const d of dirs) {
   if (missing.size) {
     problems.push(`${d.name}: light surface colors not covered in addons/seminary/styles/index.css: ${[...missing].join(', ')}`);
   }
+  // Markdown on the line right after an opening HTML tag is NOT parsed (shows literal **).
+  const lines = src.split('\n');
+  const unparsed = lines.reduce((n, l, i) => n + (i > 0 && /^<(div|p|span|li)[^>]*>\s*$/.test(lines[i - 1]) && !/^</.test(l) && /\*\*|`|\[[^\]]+\]\(/.test(l) ? 1 : 0), 0);
+  if (unparsed) {
+    problems.push(`${d.name}: ${unparsed} line(s) of markdown directly after an opening HTML tag won't render; add a blank line after the tag`);
+  }
   if (HARDCODED.test(src)) {
     problems.push(`${d.name}: hard-coded light background (inline style or bg-[#...]); use a bg-*-50 class instead`);
   }

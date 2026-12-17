@@ -187,6 +187,7 @@ Joseph suspected if he returned to Missouri, he would be killed, so he went into
 While hiding in Edward Hunter's home, Joseph had many thoughts and feelings about baptisms for the dead.
 
 <div class="text-center mt-6 text-lg italic text-blue-600">
+
 See [Doctrine and Covenants 128:1](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/128.1?lang=eng#p1)
 </div>
 
@@ -683,22 +684,27 @@ layout: section
 <v-clicks>
 
 <div class="p-4 bg-blue-50 rounded-lg text-gray-800">
+
 💝 **"Baptism for YOUR dead"** - Our doctrinal obligation is to our own ancestors
 </div>
 
 <div class="p-4 bg-green-50 rounded-lg text-gray-800">
+
 🏛️ **Heaven is organized by families** - Temple work creates eternal bonds
 </div>
 
 <div class="p-4 bg-purple-50 rounded-lg text-gray-800">
+
 ✨ **This work saves us too** - Family history blesses both the dead and the living
 </div>
 
 <div class="p-4 bg-yellow-50 rounded-lg text-gray-800">
+
 🕊️ **God trusts you** - You have the technology, access, and ability to do this work
 </div>
 
 <div class="p-4 bg-pink-50 rounded-lg text-gray-800">
+
 ✝️ **Become like Christ** - Serving our ancestors helps us become more Christlike
 </div>
 

@@ -137,6 +137,7 @@ What do you do every single day<br/>without even thinking about it?
 </div>
 
 <div class="text-xl text-gray-700">
+
 Actions we repeat over time become **habits**.
 </div>
 
@@ -297,6 +298,91 @@ layout: default
 Presenter Notes:
 - Keep this short (2-3 min). Listen for: habits shape who we become, they add up over time, they affect how close we feel to God; change is hard because habits are automatic, we get discouraged, we try alone.
 - Transition: Good news. We don't have to do this alone.
+-->
+
+---
+layout: center
+class: text-center
+---
+
+# Persistence
+
+<div class="flex gap-8 items-center max-w-6xl mx-auto text-left">
+
+<div class="shrink-0 text-center">
+
+<img src="./images/heber-j-grant.jpg" alt="Portrait of President Heber J. Grant" class="rounded-lg shadow h-80 w-auto" />
+
+<div class="text-sm mt-2 opacity-70">President Heber J. Grant</div>
+
+</div>
+
+<div class="space-y-5">
+
+<div class="p-6 bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl text-gray-800">
+
+<div class="text-2xl font-bold !leading-relaxed [&_p]:!leading-relaxed">
+
+“That which we persist in doing becomes easier for us to do; not that the nature of the thing is changed, but that our power to do is increased.”
+
+</div>
+
+<div class="text-base mt-3">
+
+Often quoted by President Grant; sometimes attributed to Ralph Waldo Emerson
+
+</div>
+
+</div>
+
+<div class="p-5 bg-yellow-50 rounded-xl text-lg text-gray-800">
+
+🎵 He couldn't carry a tune. He practiced one song more than **5,000 times**, and later said, “Now I can learn a song in a few hours.”
+
+</div>
+
+</div>
+
+</div>
+
+<!--
+Presenter Notes:
+- Source: "Chapter 4: Persistence," Teachings of Presidents of the Church: Heber J. Grant (2011), 33-41. https://www.churchofjesuschrist.org/study/manual/teachings-heber-j-grant/chapter-4
+- Quote: the manual says President Grant often quoted it, and that it is sometimes attributed to Ralph Waldo Emerson (footnote: Gospel Standards, 355).
+- Singing story: he tried to sing from age nine without success. Around age 43 his baritone private secretary told him, "Anybody who has a voice and perseverance can sing," and became his teacher. After two hours of practice he still couldn't sing one line. He practiced one song more than 5,000 times, sang it in public and "made a mess of it," then practiced another six months. Later: "Now I can learn a song in a few hours."
+- Tie-in: habits change the same way. Small, repeated effort, with the Lord's help, builds the power to do. Set up the lesson: Christ can help us change.
+- Photo: public-domain portrait from Wikimedia Commons (File:Heber J Grant.jpg, "PD US expired"), saved at images/heber-j-grant.jpg.
+- Verify the exact quote wording against the manual page before class (the lesson prep fetched it in fragments).
+-->
+
+---
+layout: default
+---
+
+# Habits in the Old Testament
+
+<div class="p-6 bg-blue-50 rounded-lg text-xl text-gray-800">
+
+- <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/dan/6?lang=eng&id=p10#p10">**Daniel 6:10**</a>: Daniel prayed three times a day, “as he did aforetime.”
+
+- <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/jer/13?lang=eng&id=p23#p23">**Jeremiah 13:23**</a>: Bad habits can feel impossible to change, like a leopard changing its spots.
+
+- <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/ps/119?lang=eng&id=p59#p59">**Psalm 119:59**</a>: “I thought on my ways, and turned my feet unto thy testimonies.”
+
+- <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/prov/4?lang=eng&id=p26#p26">**Proverbs 4:26**</a>: Ponder the path of your feet, and let all your ways be established.
+
+- <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/prov/22?lang=eng&id=p6#p6">**Proverbs 22:6**</a>: Train up a child in the way he should go.
+
+- <a href="https://www.churchofjesuschrist.org/study/scriptures/ot/ps/1?lang=eng&id=p2-p3#p2">**Psalm 1:2–3**</a>: Those who delight in the law of the Lord and meditate day and night are like a tree planted by water.
+
+</div>
+
+<!--
+Presenter Notes:
+- Short summaries, not full quotes, except the Daniel 6:10 and Psalm 119:59 phrases. Read the verses aloud from the links if time allows.
+- Daniel: a good habit that held under pressure. Jeremiah: why changing is hard, which sets up "Jesus Christ Can Help Us Change" next.
+- Psalm 119:59 models the pattern: think about our ways, then turn.
+- Verify the wording against the linked verses before class.
 -->
 
 ---

@@ -232,26 +232,32 @@ layout: default
 <v-clicks>
 
 <div class="p-3 bg-red-50 rounded-lg text-sm text-gray-800">
+
 💀 **Death** - Physical and spiritual death entered the world
 </div>
 
 <div class="p-3 bg-orange-50 rounded-lg text-sm text-gray-800">
+
 😢 **Sorrow** - Pain, suffering, and sadness became part of life
 </div>
 
 <div class="p-3 bg-yellow-50 rounded-lg text-sm text-gray-800">
+
 💼 **Work** - Adam and Eve had to work to provide for themselves
 </div>
 
 <div class="p-3 bg-green-50 rounded-lg text-sm text-gray-800">
+
 👶 **Children** - They could now have children (mortality began!)
 </div>
 
 <div class="p-3 bg-blue-50 rounded-lg text-sm text-gray-800">
+
 🎯 **Opposition** - Good and evil, joy and sorrow, all became possible
 </div>
 
 <div class="p-3 bg-purple-50 rounded-lg text-sm text-gray-800">
+
 🌱 **Growth** - They could learn, progress, and become like God
 </div>
 
@@ -497,22 +503,27 @@ layout: default
 <v-clicks>
 
 <div class="p-2 bg-blue-50 rounded-lg text-sm max-w-3xl mx-auto text-gray-800">
+
 🌍 **The Fall was essential** - Without it, we wouldn't exist
 </div>
 
 <div class="p-2 bg-green-50 rounded-lg text-sm max-w-3xl mx-auto text-gray-800">
+
 👶 **The Fall made mortality possible** - We can be born, learn, and grow
 </div>
 
 <div class="p-2 bg-purple-50 rounded-lg text-sm max-w-3xl mx-auto text-gray-800">
+
 🎯 **The Fall brought opposition** - Necessary for agency and growth
 </div>
 
 <div class="p-2 bg-yellow-50 rounded-lg text-sm max-w-3xl mx-auto text-gray-800">
+
 💝 **The Fall was part of God's plan** - It wasn't a mistake, it was necessary
 </div>
 
 <div class="p-2 bg-pink-50 rounded-lg text-sm max-w-3xl mx-auto text-gray-800">
+
 ✨ **The Fall makes eternal life possible** - It's the path to becoming like God
 </div>
 

@@ -194,6 +194,7 @@ layout: default
 - The fate of Joseph's brother Alvin
 
 <div class="text-center mt-2 text-sm italic text-blue-600">
+
 This vision is now [Doctrine and Covenants 137](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/137?lang=eng)
 </div>
 

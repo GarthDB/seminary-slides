@@ -256,6 +256,7 @@ What are some important lessons a teenager today could learn from Naaman's exper
 </div>
 
 <div class="p-4 bg-white border border-blue-200 rounded-lg text-xs italic">
+
 Optional: watch ["Naaman and Elisha"](https://www.churchofjesuschrist.org/media/video/2011-03-0074-naaman-and-elisha) (14:30) to help find lessons.
 </div>
 
@@ -314,6 +315,7 @@ layout: default
 </div>
 
 <div class="p-3 bg-white border border-blue-200 rounded-lg text-xs italic">
+
 Optional: watch ["Abide the Day in Christ"](https://www.churchofjesuschrist.org/media/video/2011-03-0074-abide-the-day-in-christ) (2:30–4:23) — Sister Amy A. Wright's family strengthened through small and simple things.
 </div>
 

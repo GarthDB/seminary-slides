@@ -209,6 +209,7 @@ At Gibeon the Lord appeared to Solomon in a dream and said:
 <div class="grid grid-cols-3 gap-3 text-sm">
 
 <div class="p-4 bg-white border border-gray-200 rounded-lg">
+
 **What he could have asked for:**
 - Long life
 - Riches
@@ -216,11 +217,13 @@ At Gibeon the Lord appeared to Solomon in a dream and said:
 </div>
 
 <div class="p-4 bg-white border border-amber-200 rounded-lg">
+
 **What he asked for instead:**
 → (We'll read it together)
 </div>
 
 <div class="p-4 bg-white border border-green-200 rounded-lg">
+
 **What the Lord actually gave him:**
 → (Even more)
 </div>
@@ -341,6 +344,7 @@ Solomon knew exactly what that meant. He gave her the child.
 </div>
 
 <div class="p-3 bg-white border border-teal-200 rounded-lg italic text-xs">
+
 See also: [1 Kings 4:29–32, 34](https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/4?lang=eng&id=p29-p32,p34#p29) — the fruits of Solomon's reign across all Israel
 </div>
 
@@ -376,16 +380,19 @@ As we humbly recognize our weakness and seek the Lord's help to bless others, He
 <div class="grid grid-cols-3 gap-3 text-sm">
 
 <div class="p-4 bg-blue-50 rounded-lg text-gray-800">
+
 **Acknowledge weakness**
 "I am but a little child." (1 Kings 3:7)
 </div>
 
 <div class="p-4 bg-green-50 rounded-lg text-gray-800">
+
 **Ask to bless others**
 "Give me what I need to serve." (1 Kings 3:9)
 </div>
 
 <div class="p-4 bg-purple-50 rounded-lg text-gray-800">
+
 **Receive the Lord's increase**
 Wisdom, and more. (1 Kings 3:12–13)
 </div>
